@@ -1,6 +1,6 @@
-# RateMate Currency Converter
+# DumplingRates Currency Converter
 
-Public site for the RateMate Android app: the privacy policy and a short support page.
+Public site for the DumplingRates Android app (formerly RateMate): the privacy policy and a short support page.
 
 - Site: https://3lvis777.github.io/ratemate/
 - Privacy policy: https://3lvis777.github.io/ratemate/privacy.html
